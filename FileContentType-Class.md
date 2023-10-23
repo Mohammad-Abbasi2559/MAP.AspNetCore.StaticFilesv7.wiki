@@ -8,6 +8,8 @@ This `static` class work with content type.
 
 * Get Mime Type from file name
 
+**Note :** This method return null when file extension is incorrect
+
 ### bool TryContentType(string fileName)
 
 * Check file extension is correct or not.
