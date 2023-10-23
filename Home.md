@@ -14,4 +14,15 @@
 * Clean and safe Svg
 * ...
 
-### Features of classes
+***
+
+### Features of classes ........
+
+
+#### [FileContentType Class](https://github.com/Mohammad-Abbasi2559/MAP.AspNetCore.StaticFilesv7/wiki/FileContentType-Class)
+
+#### [FileExtension Class](https://github.com/Mohammad-Abbasi2559/MAP.AspNetCore.StaticFilesv7/wiki/RegularFileName-Class)
+
+#### [RegularFileName Class](https://github.com/Mohammad-Abbasi2559/MAP.AspNetCore.StaticFilesv7/wiki/RegularFileName-Class)
+
+#### [UrlOperation Class](https://github.com/Mohammad-Abbasi2559/MAP.AspNetCore.StaticFilesv7/wiki/UrlOperation-Class)
