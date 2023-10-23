@@ -16,8 +16,6 @@
 
 ***
 
-### Features of classes ........
-
 
 #### [FileContentType Class](https://github.com/Mohammad-Abbasi2559/MAP.AspNetCore.StaticFilesv7/wiki/FileContentType-Class)
 
